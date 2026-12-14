@@ -2,8 +2,8 @@
 
 ## Sobre o projeto
 
-Projeto desenvolvido em C# e .NET 10 como desafio prÃ¡tico da
-FormaÃ§Ã£o .NET Developer da DIO.
+Projeto desenvolvido em C# e .NET 10 como desafio prático da
+Formação .NET Developer da DIO.
 
 ## Funcionalidades
 
