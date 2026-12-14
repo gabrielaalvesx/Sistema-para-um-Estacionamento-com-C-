@@ -1,29 +1,29 @@
-﻿# Sistema de Estacionamento em C Sharp
+@'
+# Sistema de Estacionamento em C#
 
 ## Sobre o projeto
 
-Projeto desenvolvido em C# e .NET 10 como desafio prático da
-Formação .NET Developer da DIO.
+Projeto desenvolvido em C# e .NET 10 como desafio prático da Formação .NET Developer da DIO.
 
 ## Funcionalidades
 
-- Cadastro de veÃ­culos.
-- Listagem de veÃ­culos estacionados.
-- RemoÃ§Ã£o de veÃ­culos.
-- CÃ¡lculo do valor do estacionamento.
-- ValidaÃ§Ã£o de placas vazias.
+- Cadastro de veículos.
+- Listagem de veículos estacionados.
+- Remoção de veículos.
+- Cálculo do valor do estacionamento.
+- Validação de placas vazias.
 - Bloqueio de placas duplicadas.
-- Aviso para veÃ­culos nÃ£o encontrados.
+- Aviso para veículos não encontrados.
 
 ## Tecnologias
 
 - C#
 - .NET 10
-- ProgramaÃ§Ã£o Orientada a Objetos
+- Programação Orientada a Objetos
 
-## EvidÃªncias dos testes
+## Evidências dos testes
 
-As imagens dos testes estÃ£o disponÃ­veis na pasta imagens.
+As imagens dos testes estão disponíveis na pasta imagens.
 
 ## Como executar
 
@@ -33,9 +33,3 @@ As imagens dos testes estÃ£o disponÃ­veis na pasta imagens.
 
 ```powershell
 dotnet run
-```
-
-## Autora
-
-Projeto desenvolvido como desafio da DIO.
-
